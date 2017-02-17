@@ -14,4 +14,4 @@
 - git (`sudo apt install git`)
 - ssh (`sudo apt install ssh`)
 - pip (`sudo apt install python3-pip`)
-- virtualenv ('sudo pip3 install virtualenv')
+- virtualenv (`sudo pip3 install virtualenv`)
